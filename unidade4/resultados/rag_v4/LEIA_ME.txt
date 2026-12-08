@@ -1,0 +1,1 @@
+Experiência incompleta: quatro perguntas concluídas em MPS/float16. Tentativas em Q16 foram interrompidas em MPS e CPU durante F.linear. Nenhuma saída concluída foi modificada. Protocolos, fontes e logs preservados. Não usada como execução final. O finalizador usa a execução COMPLETA rag_v3 (16 perguntas).

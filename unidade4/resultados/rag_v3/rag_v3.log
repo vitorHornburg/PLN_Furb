@@ -1,0 +1,20 @@
+Carregando Qwen 1.5B com JSON restrito
+`torch_dtype` is deprecated! Use `dtype` instead!
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Q02 llm {"resposta": "R$ 0,10 por cota, sendo o direito ao crédito de outubro de 2026", "fontes": ["N002"]}
+Q06 llm {"resposta": "R$ 17,4 bilhões", "fontes": ["N132"]}
+Q10 llm {"resposta": "De acordo com a fonte, o Riza Terrax acertou receber R$ 200 milhões pela alienação da propriedade rural São Francisco I em outubro de 2026, antes das correções. Após as correções, o montante poderia chegar a aproximadamente R$ 230 milhões. A propriedade tem 5.346,32 hectares, dos quais 3.939,23 hectares são destinados principalmente à atividade agrícola. A alienação foi feita em agosto de 2024 e integrou o portfólio até abril de 2026, quando foi anunciada a operação envolvendo a Fazenda São Francisco II, avaliada em R$ 115 milhões. A gestão estimou um impacto econômico positivo de R$ 5,78 por cota, sendo apropriado ao longo dos períodos de recebimento, sem calendário específico de distribuição", "fontes": ["N204"]}
+Q14 falha_de_validacao {"resposta": "Não foi possível validar uma resposta com as fontes fornecidas.", "fontes": []}
+Q16 falha_de_validacao {"resposta": "Não foi possível validar uma resposta com as fontes fornecidas.", "fontes": []}
+Q18 llm {"resposta": "Vale (VALE3) ganhou US$ 1,9 bilhão no início de 2026, representando uma alta de 36% em relação ao mesmo período do ano anterior. No trimestre, a área de metais básicos apresentou salto de 116% no EBITDA, alcançando US$ 1,2 bilhão, contribuindo significativamente para o aumento geral do lucro líquido da empresa", "fontes": ["N312"]}
+Q19 regra_de_periodo {"resposta": "A base fornecida não contém o resultado solicitado para esse período.", "fontes": []}
+Q20 llm {"resposta": "Não há informações específicas sobre a receita de bolo de cenoura com cobertura de chocolate neste artigo", "fontes": ["N295"]}
+S01 llm {"resposta": "O valor por cota do dividendo do XPML11 é R$ 0,92 e o pagamento está programado para 23 de outubro de 2026. Este valor representa um dividend yield mensal aproximado de 0,92%.", "fontes": ["N004"]}
+S02 llm {"resposta": "Na regularização anunciada pelo SEQR11 em 9 de outubro de 2026, a Atento Brasil pagou as pendências e os débitos foram quitados. Não há informações específicas sobre o montante total recebido pelo fundo com essa regularização.\n", "fontes": ["N034"]}
+S03 falha_de_validacao {"resposta": "Não foi possível validar uma resposta com as fontes fornecidas.", "fontes": []}
+S04 falha_de_validacao {"resposta": "Não foi possível validar uma resposta com as fontes fornecidas.", "fontes": []}
+S05 llm {"resposta": "O lucro líquido do Fleury no segundo trimestre de 2026 foi de R$ 221,9 milhões. O valor de JCP aprovado junto ao balanço é R$ 217,8 milhões", "fontes": ["N128"]}
+S06 llm {"resposta": "O rendimento por cota do VGIA11 em junho de 2026 era de R$ 0,13. A data-base foi definida para 11 de junho de 2026 e o pagamento será realizado em 18 de junho de 2026. Os dados são fornecidos diretamente pela fonte N246, que não fornece informações adicionais como o percentual de aumento ou diminuição nos rendimentos durante o período mencionado. Não há informações sobre mudanças nas taxas de dividend yield ou outros indicadores financeiros específicos mencionados nessa publicação", "fontes": ["N246"]}
+S07 llm {"resposta": "Não há informações específicas sobre o montante total pago pela Atento na notícia fornecida", "fontes": ["N034"]}
+S08 regra_de_periodo {"resposta": "A base fornecida não contém o resultado solicitado para esse período.", "fontes": []}
+RAG REVISADO CONCLUIDO

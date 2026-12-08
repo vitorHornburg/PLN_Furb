@@ -1,0 +1,17 @@
+{
+  "answerable_questions": 6,
+  "out_of_corpus_controls": 2,
+  "generation_count": 16,
+  "rag_fully_correct": 0,
+  "rag_partial": 2,
+  "rag_unnecessary_abstentions": 3,
+  "rag_nonresponsive": 1,
+  "rag_out_of_corpus_correct_abstentions": 2,
+  "baseline_unsupported_answerable": 2,
+  "baseline_answerable_abstentions": 4,
+  "baseline_out_of_corpus_correct_abstentions": 2,
+  "rag_json_after_fence_cleanup": 8,
+  "baseline_json_after_fence_cleanup": 5,
+  "rag_with_recognizable_citations": 3,
+  "review_limitation": "Revisão assistida por IA, sem validação humana independente. Parcial exige algum fato pedido correto; completa exige todos os fatos pedidos. Citações são verificadas como IDs, não como suporte semântico automático."
+}

@@ -1,0 +1,16 @@
+{
+  "input_rows": 316,
+  "empty_texts": 0,
+  "duplicate_urls": 0,
+  "duplicate_bodies": 0,
+  "removed_promotional_paragraphs": 29,
+  "documents": 316,
+  "categories": {
+    "FIIs": 100,
+    "Negócios": 116,
+    "Fiagro": 100
+  },
+  "publication_min": "2026-04-20 16:28:43",
+  "publication_max": "2026-10-19 19:08:54",
+  "csv_sha256": "924a8700c75bf5a990304b7a76f529875d175d9c6948e698b4c03812754d40e5"
+}

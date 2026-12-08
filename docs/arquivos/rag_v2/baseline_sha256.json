@@ -1,0 +1,10 @@
+{
+  "src/experimento.py": "212cfe5fb334469dd73c85320b34664db36827bfdf934dcc4714026447b723f3",
+  "dados/consultas.json": "4556b42fc44eff832873639765a18a87cefa26987f0f8ed573cd6afcbcba6218",
+  "resultados/geracoes.json": "d94fccdb9a020dbef0f47e1b0bf9400587fb6010f9d78a2c7aa8a8ebff055406",
+  "resultados/avaliacao_geracao.json": "115853e0001af4dfe7c12352eef8c23d0e2ef99c0fae8f256452e06adddb0a89",
+  "resultados/resumo_geracao.json": "c2df0ab1156ebb0d66736ff92fcdcf58847442791b3911552f7a3a92d670c9ad",
+  "resultados/execucao.json": "c3a727e4838944d568c8a20561d249489ac35dc520c2b16f9bc4975f5e643b53",
+  "resultados/metricas.json": "ced09e6716ad0a587b97d8d4072f8edc2fe787a611353ab0a587cedf56029612",
+  "notebooks/PLN_Unidade4_Executado.ipynb": "08e1f4ccb066ce5aaa2118b8932909216f49469fb863c7d1f5f5f5bf570e22a3"
+}

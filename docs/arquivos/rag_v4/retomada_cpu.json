@@ -1,0 +1,38 @@
+{
+  "started_utc": "2026-12-07T23:59:28.203144+00:00",
+  "model": {
+    "id": "Qwen/Qwen2.5-1.5B-Instruct",
+    "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+    "local": true,
+    "quantized": false,
+    "files": [
+      "config.json",
+      "generation_config.json",
+      "merges.txt",
+      "model.safetensors",
+      "tokenizer.json",
+      "tokenizer_config.json",
+      "vocab.json"
+    ],
+    "weight_sha256": {
+      "model.safetensors": "dd924a11b4c220f385b51ffa522daea7c9f3d850e31b162bb5661df483c6d3ee"
+    }
+  },
+  "device": "cpu",
+  "dtype": "torch.float32",
+  "evaluation_sha256": "e7234889cac8d4c861d6f4c3a00314389dc425c273f27d7a7b8ceb1e8ea0794c",
+  "code_sha256": "65f78536b68f788a3b4a19f0f578e470b4c84447dcf326d3d7cef252ffced2d3",
+  "max_new_tokens": 96,
+  "logits_to_keep": 1,
+  "cpu_threads": 1,
+  "max_paragraphs": 40,
+  "max_selected": 4,
+  "generation": "IDs de parágrafos com JSON restrito; resposta final extrativa, sem síntese livre",
+  "retrieval": "E5 top1; data de publicação explícita desempata entre os cinco primeiros",
+  "development_note": "Desenvolvido após observar v2/v3. Mesmas 16 perguntas exploratórias; não é teste cego. Nenhum gabarito é passado à inferência.",
+  "versions": {
+    "torch": "2.15.0",
+    "transformers": "4.57.6",
+    "lm-format-enforcer": "0.11.3"
+  }
+}

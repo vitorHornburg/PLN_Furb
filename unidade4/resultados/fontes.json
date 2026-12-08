@@ -1,0 +1,20 @@
+{
+  "enunciado": {
+    "filename": "PLN_Trabalho_Unidade_4_Mostra_Virtual.pdf",
+    "sha256": "9502f94d3b5d650e65defefb524acd799add10e3e488625b813c76c866be2313",
+    "pages": 4
+  },
+  "repository": "https://github.com/vitorHornburg/PLN_Furb/",
+  "commit": "a1ae5cc2dc5a3ffd603338017dbac2ff829d6bf5",
+  "files_inspected": [
+    "dados/noticias_financeiras_brutas.csv",
+    "dados/coleta_resumo.json",
+    "dados/coleta_log.json",
+    "dados/modelos.json",
+    "PLN_Parte2_VitorHornburg_MarcosBorgert.ipynb",
+    "PLN_Unidade3_MarcosBorgert_VitorHornburg.ipynb",
+    "Relatorio_Unidade3_MarcosBorgert_VitorHornburg.pdf"
+  ],
+  "remote_changes": "none",
+  "new_scraping": "none"
+}

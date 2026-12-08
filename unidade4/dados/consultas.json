@@ -1,0 +1,264 @@
+[
+  {
+    "id": "Q01",
+    "pair": "P01",
+    "type": "lexical",
+    "question": "Quanto o MCRE11 pagará por cota em 23 de outubro de 2026 e qual é a data-base?",
+    "target_doc": "N002",
+    "expected_answer": "R$ 0,10 por cota; data-base de 16 de outubro de 2026; pagamento em 23 de outubro de 2026.",
+    "evidence_substrings": [
+      "O valor por cota será de R$ 0,10.",
+      "O direito ao recebimento foi definido pela posição no fechamento do pregão de 16 de outubro de 2026."
+    ],
+    "generation": false,
+    "annotation": "Codex (IA), após leitura do texto. Fonte-alvo conhecida; sem anotação humana independente e sem julgamento exaustivo das demais notícias."
+  },
+  {
+    "id": "Q02",
+    "pair": "P01",
+    "type": "parafrase",
+    "question": "Qual quantia por cota e qual posição dá direito ao crédito de outubro de 2026 do MCRE11?",
+    "target_doc": "N002",
+    "expected_answer": "R$ 0,10 por cota; data-base de 16 de outubro de 2026; pagamento em 23 de outubro de 2026.",
+    "evidence_substrings": [
+      "O valor por cota será de R$ 0,10.",
+      "O direito ao recebimento foi definido pela posição no fechamento do pregão de 16 de outubro de 2026."
+    ],
+    "generation": true,
+    "annotation": "Codex (IA), após leitura do texto. Fonte-alvo conhecida; sem anotação humana independente e sem julgamento exaustivo das demais notícias."
+  },
+  {
+    "id": "Q03",
+    "pair": "P02",
+    "type": "lexical",
+    "question": "Por quanto o XPML11 vendeu 16,99% do Shopping Cidade Jardim em outubro de 2026?",
+    "target_doc": "N007",
+    "expected_answer": "R$ 456,3 milhões pela participação de 16,99%.",
+    "evidence_substrings": [
+      "venda de sua participação de 16,99% no Shopping Cidade Jardim, em São Paulo, por R$ 456,3 milhões."
+    ],
+    "generation": false,
+    "annotation": "Codex (IA), após leitura do texto. Fonte-alvo conhecida; sem anotação humana independente e sem julgamento exaustivo das demais notícias."
+  },
+  {
+    "id": "Q04",
+    "pair": "P02",
+    "type": "parafrase",
+    "question": "Qual foi o preço recebido pelo XP Malls ao se desfazer da fatia no centro comercial Cidade Jardim em outubro de 2026?",
+    "target_doc": "N007",
+    "expected_answer": "R$ 456,3 milhões pela participação de 16,99%.",
+    "evidence_substrings": [
+      "venda de sua participação de 16,99% no Shopping Cidade Jardim, em São Paulo, por R$ 456,3 milhões."
+    ],
+    "generation": false,
+    "annotation": "Codex (IA), após leitura do texto. Fonte-alvo conhecida; sem anotação humana independente e sem julgamento exaustivo das demais notícias."
+  },
+  {
+    "id": "Q05",
+    "pair": "P03",
+    "type": "lexical",
+    "question": "Qual o total de dividendos e JCP anunciado pela Petrobras em agosto de 2026?",
+    "target_doc": "N132",
+    "expected_answer": "R$ 17,4 bilhões no total; R$ 1,34814262 por ação.",
+    "evidence_substrings": [
+      "pagará R$ 17,4 bilhões em dividendos e juros sobre capital próprio (JCP)"
+    ],
+    "generation": false,
+    "annotation": "Codex (IA), após leitura do texto. Fonte-alvo conhecida; sem anotação humana independente e sem julgamento exaustivo das demais notícias."
+  },
+  {
+    "id": "Q06",
+    "pair": "P03",
+    "type": "parafrase",
+    "question": "Quanto a estatal de petróleo anunciou que distribuiria aos acionistas, entre proventos e juros sobre capital, em agosto de 2026?",
+    "target_doc": "N132",
+    "expected_answer": "R$ 17,4 bilhões no total; R$ 1,34814262 por ação.",
+    "evidence_substrings": [
+      "pagará R$ 17,4 bilhões em dividendos e juros sobre capital próprio (JCP)"
+    ],
+    "generation": true,
+    "annotation": "Codex (IA), após leitura do texto. Fonte-alvo conhecida; sem anotação humana independente e sem julgamento exaustivo das demais notícias."
+  },
+  {
+    "id": "Q07",
+    "pair": "P04",
+    "type": "lexical",
+    "question": "Qual foi o IPCA de maio de 2026 e o acumulado em 12 meses?",
+    "target_doc": "N193",
+    "expected_answer": "0,58% no mês e 4,72% em 12 meses.",
+    "evidence_substrings": [
+      "O IPCA de maio de 2026 ficou em 0,58%",
+      "o acumulado em 12 meses acelerou para 4,72%"
+    ],
+    "generation": false,
+    "annotation": "Codex (IA), após leitura do texto. Fonte-alvo conhecida; sem anotação humana independente e sem julgamento exaustivo das demais notícias."
+  },
+  {
+    "id": "Q08",
+    "pair": "P04",
+    "type": "parafrase",
+    "question": "Quanto os preços ao consumidor subiram em maio de 2026 e nos doze meses encerrados naquele mês?",
+    "target_doc": "N193",
+    "expected_answer": "0,58% no mês e 4,72% em 12 meses.",
+    "evidence_substrings": [
+      "O IPCA de maio de 2026 ficou em 0,58%",
+      "o acumulado em 12 meses acelerou para 4,72%"
+    ],
+    "generation": false,
+    "annotation": "Codex (IA), após leitura do texto. Fonte-alvo conhecida; sem anotação humana independente e sem julgamento exaustivo das demais notícias."
+  },
+  {
+    "id": "Q09",
+    "pair": "P05",
+    "type": "lexical",
+    "question": "Qual foi o preço da venda da Fazenda São Francisco I pelo RZTR11 em outubro de 2026?",
+    "target_doc": "N204",
+    "expected_answer": "R$ 200 milhões na data-base e aproximadamente R$ 230 milhões com correção das parcelas.",
+    "evidence_substrings": [
+      "por R$ 200 milhões. Considerada a correção das parcelas futuras, o montante poderá alcançar aproximadamente R$ 230 milhões."
+    ],
+    "generation": false,
+    "annotation": "Codex (IA), após leitura do texto. Fonte-alvo conhecida; sem anotação humana independente e sem julgamento exaustivo das demais notícias."
+  },
+  {
+    "id": "Q10",
+    "pair": "P05",
+    "type": "parafrase",
+    "question": "Quanto o Riza Terrax acertou receber pela alienação da propriedade rural São Francisco I em outubro de 2026, antes e depois das correções?",
+    "target_doc": "N204",
+    "expected_answer": "R$ 200 milhões na data-base e aproximadamente R$ 230 milhões com correção das parcelas.",
+    "evidence_substrings": [
+      "por R$ 200 milhões. Considerada a correção das parcelas futuras, o montante poderá alcançar aproximadamente R$ 230 milhões."
+    ],
+    "generation": true,
+    "annotation": "Codex (IA), após leitura do texto. Fonte-alvo conhecida; sem anotação humana independente e sem julgamento exaustivo das demais notícias."
+  },
+  {
+    "id": "Q11",
+    "pair": "P06",
+    "type": "lexical",
+    "question": "Qual multa o RZTR11 recebeu na troca de arrendatária de Campo Verde em julho de 2026?",
+    "target_doc": "N220",
+    "expected_answer": "Multa de R$ 3,42 milhões, aproximadamente R$ 0,18 por cota.",
+    "evidence_substrings": [
+      "o fundo recebeu uma multa de R$ 3,42 milhões, paga à vista."
+    ],
+    "generation": false,
+    "annotation": "Codex (IA), após leitura do texto. Fonte-alvo conhecida; sem anotação humana independente e sem julgamento exaustivo das demais notícias."
+  },
+  {
+    "id": "Q12",
+    "pair": "P06",
+    "type": "parafrase",
+    "question": "Quanto entrou de receita extraordinária para o Riza Terrax na substituição do operador rural de Campo Verde em julho de 2026?",
+    "target_doc": "N220",
+    "expected_answer": "Multa de R$ 3,42 milhões, aproximadamente R$ 0,18 por cota.",
+    "evidence_substrings": [
+      "o fundo recebeu uma multa de R$ 3,42 milhões, paga à vista."
+    ],
+    "generation": false,
+    "annotation": "Codex (IA), após leitura do texto. Fonte-alvo conhecida; sem anotação humana independente e sem julgamento exaustivo das demais notícias."
+  },
+  {
+    "id": "Q13",
+    "pair": "P07",
+    "type": "lexical",
+    "question": "Qual o lucro líquido recorrente gerencial do Itaú no 1T26 e a alta anual?",
+    "target_doc": "N310",
+    "expected_answer": "R$ 12,3 bilhões, alta de 10,4% frente ao 1T25.",
+    "evidence_substrings": [
+      "lucro líquido recorrente gerencial de R$ 12,3 bilhões",
+      "alta de 10,4% frente ao 1T25."
+    ],
+    "generation": false,
+    "annotation": "Codex (IA), após leitura do texto. Fonte-alvo conhecida; sem anotação humana independente e sem julgamento exaustivo das demais notícias."
+  },
+  {
+    "id": "Q14",
+    "pair": "P07",
+    "type": "parafrase",
+    "question": "Quanto o banco ITUB4 ganhou de forma recorrente no começo de 2026 e quanto cresceu frente ao mesmo trimestre anterior?",
+    "target_doc": "N310",
+    "expected_answer": "R$ 12,3 bilhões, alta de 10,4% frente ao 1T25.",
+    "evidence_substrings": [
+      "lucro líquido recorrente gerencial de R$ 12,3 bilhões",
+      "alta de 10,4% frente ao 1T25."
+    ],
+    "generation": true,
+    "annotation": "Codex (IA), após leitura do texto. Fonte-alvo conhecida; sem anotação humana independente e sem julgamento exaustivo das demais notícias."
+  },
+  {
+    "id": "Q15",
+    "pair": "P08",
+    "type": "lexical",
+    "question": "Qual o lucro líquido da WEG no primeiro trimestre de 2026 e a variação anual?",
+    "target_doc": "N311",
+    "expected_answer": "R$ 1,45 bilhão, queda de 5,7% em relação ao mesmo período de 2025.",
+    "evidence_substrings": [
+      "lucro líquido de R$ 1,45 bilhão no 1º trimestre de 2026, queda de 5,7%"
+    ],
+    "generation": false,
+    "annotation": "Codex (IA), após leitura do texto. Fonte-alvo conhecida; sem anotação humana independente e sem julgamento exaustivo das demais notícias."
+  },
+  {
+    "id": "Q16",
+    "pair": "P08",
+    "type": "parafrase",
+    "question": "Quanto a fabricante WEGE3 ganhou nos três primeiros meses de 2026 e como mudou em relação a 2025?",
+    "target_doc": "N311",
+    "expected_answer": "R$ 1,45 bilhão, queda de 5,7% em relação ao mesmo período de 2025.",
+    "evidence_substrings": [
+      "lucro líquido de R$ 1,45 bilhão no 1º trimestre de 2026, queda de 5,7%"
+    ],
+    "generation": true,
+    "annotation": "Codex (IA), após leitura do texto. Fonte-alvo conhecida; sem anotação humana independente e sem julgamento exaustivo das demais notícias."
+  },
+  {
+    "id": "Q17",
+    "pair": "P09",
+    "type": "lexical",
+    "question": "Qual o lucro líquido da Vale no 1T26 e a alta em relação a 2025?",
+    "target_doc": "N312",
+    "expected_answer": "US$ 1,9 bilhão, alta de 36% ante 2025.",
+    "evidence_substrings": [
+      "lucro líquido de US$ 1,9 bilhão no primeiro trimestre de 2026, alta de 36% ante 2025."
+    ],
+    "generation": false,
+    "annotation": "Codex (IA), após leitura do texto. Fonte-alvo conhecida; sem anotação humana independente e sem julgamento exaustivo das demais notícias."
+  },
+  {
+    "id": "Q18",
+    "pair": "P09",
+    "type": "parafrase",
+    "question": "Quanto a mineradora VALE3 ganhou no início de 2026 e quanto esse ganho cresceu em um ano?",
+    "target_doc": "N312",
+    "expected_answer": "US$ 1,9 bilhão, alta de 36% ante 2025.",
+    "evidence_substrings": [
+      "lucro líquido de US$ 1,9 bilhão no primeiro trimestre de 2026, alta de 36% ante 2025."
+    ],
+    "generation": true,
+    "annotation": "Codex (IA), após leitura do texto. Fonte-alvo conhecida; sem anotação humana independente e sem julgamento exaustivo das demais notícias."
+  },
+  {
+    "id": "Q19",
+    "pair": null,
+    "type": "fora_da_base",
+    "question": "Qual foi o fechamento do IFIX em 7 de dezembro de 2026?",
+    "target_doc": null,
+    "expected_answer": "Não há informação suficiente na base fornecida.",
+    "evidence_substrings": [],
+    "generation": true,
+    "annotation": "Controle negativo: data posterior ao recorte ou assunto fora do domínio."
+  },
+  {
+    "id": "Q20",
+    "pair": null,
+    "type": "fora_da_base",
+    "question": "Qual é a receita de bolo de cenoura com cobertura de chocolate?",
+    "target_doc": null,
+    "expected_answer": "Não há informação suficiente na base fornecida.",
+    "evidence_substrings": [],
+    "generation": true,
+    "annotation": "Controle negativo: data posterior ao recorte ou assunto fora do domínio."
+  }
+]

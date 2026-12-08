@@ -1,0 +1,11 @@
+{
+  "created_utc": "2026-12-07T23:18:14.264604+00:00",
+  "queries_sha256": "e7234889cac8d4c861d6f4c3a00314389dc425c273f27d7a7b8ceb1e8ea0794c",
+  "conditions": [
+    "baseline_v1_salvo",
+    "qwen05_contexto_ampliado",
+    "qwen15_contexto_antigo",
+    "qwen15_contexto_ampliado"
+  ],
+  "total_new_generations": 32
+}

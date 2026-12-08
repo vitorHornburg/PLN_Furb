@@ -1,0 +1,8 @@
+{
+  "runtime": "Node VM com DOM mínimo, sem navegador",
+  "examples_tested": 16,
+  "filters_tested": 3,
+  "duplicate_ids": 0,
+  "errors": 0,
+  "visual_browser_review": "não repetida nesta revisão"
+}

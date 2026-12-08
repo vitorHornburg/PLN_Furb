@@ -1,0 +1,368 @@
+{
+  "created_utc": "2026-12-07T23:18:14.264604+00:00",
+  "queries": [
+    {
+      "id": "Q02",
+      "pair": "P01",
+      "type": "parafrase",
+      "question": "Qual quantia por cota e qual posição dá direito ao crédito de outubro de 2026 do MCRE11?",
+      "target_doc": "N002",
+      "expected_answer": "R$ 0,10 por cota; data-base de 16 de outubro de 2026; pagamento em 23 de outubro de 2026.",
+      "evidence_substrings": [
+        "O valor por cota será de R$ 0,10.",
+        "O direito ao recebimento foi definido pela posição no fechamento do pregão de 16 de outubro de 2026."
+      ],
+      "generation": true,
+      "annotation": "Codex (IA), após leitura do texto. Fonte-alvo conhecida; sem anotação humana independente e sem julgamento exaustivo das demais notícias.",
+      "cohort": "comparacao_original",
+      "answerable": true,
+      "required_facts": [
+        {
+          "pattern": "0[,.]10|dez centavos",
+          "description": "R$ 0,10 por cota"
+        },
+        {
+          "pattern": "16\\s+(?:de\\s+)?outubro(?:\\s+de)?\\s+2026|16/10/2026|2026-10-16",
+          "description": "data-base 16/10/2026"
+        }
+      ],
+      "evaluation_note": "Mesmos fatos pedidos na pergunta original. Os padrões são triagem; moeda, sentido, completude, fontes e afirmações adicionais também serão revisados."
+    },
+    {
+      "id": "Q06",
+      "pair": "P03",
+      "type": "parafrase",
+      "question": "Quanto a estatal de petróleo anunciou que distribuiria aos acionistas, entre proventos e juros sobre capital, em agosto de 2026?",
+      "target_doc": "N132",
+      "expected_answer": "R$ 17,4 bilhões no total; R$ 1,34814262 por ação.",
+      "evidence_substrings": [
+        "pagará R$ 17,4 bilhões em dividendos e juros sobre capital próprio (JCP)"
+      ],
+      "generation": true,
+      "annotation": "Codex (IA), após leitura do texto. Fonte-alvo conhecida; sem anotação humana independente e sem julgamento exaustivo das demais notícias.",
+      "cohort": "comparacao_original",
+      "answerable": true,
+      "required_facts": [
+        {
+          "pattern": "17[,.]4\\s*(?:bilh|bi\\b)|17[.,]400[.,]000[.,]000",
+          "description": "R$ 17,4 bilhões no total"
+        }
+      ],
+      "evaluation_note": "Mesmos fatos pedidos na pergunta original. Os padrões são triagem; moeda, sentido, completude, fontes e afirmações adicionais também serão revisados."
+    },
+    {
+      "id": "Q10",
+      "pair": "P05",
+      "type": "parafrase",
+      "question": "Quanto o Riza Terrax acertou receber pela alienação da propriedade rural São Francisco I em outubro de 2026, antes e depois das correções?",
+      "target_doc": "N204",
+      "expected_answer": "R$ 200 milhões na data-base e aproximadamente R$ 230 milhões com correção das parcelas.",
+      "evidence_substrings": [
+        "por R$ 200 milhões. Considerada a correção das parcelas futuras, o montante poderá alcançar aproximadamente R$ 230 milhões."
+      ],
+      "generation": true,
+      "annotation": "Codex (IA), após leitura do texto. Fonte-alvo conhecida; sem anotação humana independente e sem julgamento exaustivo das demais notícias.",
+      "cohort": "comparacao_original",
+      "answerable": true,
+      "required_facts": [
+        {
+          "pattern": "200\\s*(?:milh|mi\\b)",
+          "description": "R$ 200 milhões antes da correção"
+        },
+        {
+          "pattern": "230\\s*(?:milh|mi\\b)",
+          "description": "aproximadamente R$ 230 milhões após correção"
+        }
+      ],
+      "evaluation_note": "Mesmos fatos pedidos na pergunta original. Os padrões são triagem; moeda, sentido, completude, fontes e afirmações adicionais também serão revisados."
+    },
+    {
+      "id": "Q14",
+      "pair": "P07",
+      "type": "parafrase",
+      "question": "Quanto o banco ITUB4 ganhou de forma recorrente no começo de 2026 e quanto cresceu frente ao mesmo trimestre anterior?",
+      "target_doc": "N310",
+      "expected_answer": "R$ 12,3 bilhões, alta de 10,4% frente ao 1T25.",
+      "evidence_substrings": [
+        "lucro líquido recorrente gerencial de R$ 12,3 bilhões",
+        "alta de 10,4% frente ao 1T25."
+      ],
+      "generation": true,
+      "annotation": "Codex (IA), após leitura do texto. Fonte-alvo conhecida; sem anotação humana independente e sem julgamento exaustivo das demais notícias.",
+      "cohort": "comparacao_original",
+      "answerable": true,
+      "required_facts": [
+        {
+          "pattern": "12[,.]3\\s*(?:bilh|bi\\b)",
+          "description": "lucro de R$ 12,3 bilhões"
+        },
+        {
+          "pattern": "10[,.]4\\s*%",
+          "description": "crescimento de 10,4%"
+        }
+      ],
+      "evaluation_note": "Mesmos fatos pedidos na pergunta original. Os padrões são triagem; moeda, sentido, completude, fontes e afirmações adicionais também serão revisados."
+    },
+    {
+      "id": "Q16",
+      "pair": "P08",
+      "type": "parafrase",
+      "question": "Quanto a fabricante WEGE3 ganhou nos três primeiros meses de 2026 e como mudou em relação a 2025?",
+      "target_doc": "N311",
+      "expected_answer": "R$ 1,45 bilhão, queda de 5,7% em relação ao mesmo período de 2025.",
+      "evidence_substrings": [
+        "lucro líquido de R$ 1,45 bilhão no 1º trimestre de 2026, queda de 5,7%"
+      ],
+      "generation": true,
+      "annotation": "Codex (IA), após leitura do texto. Fonte-alvo conhecida; sem anotação humana independente e sem julgamento exaustivo das demais notícias.",
+      "cohort": "comparacao_original",
+      "answerable": true,
+      "required_facts": [
+        {
+          "pattern": "1[,.]45\\s*(?:bilh|bi\\b)",
+          "description": "lucro de R$ 1,45 bilhão"
+        },
+        {
+          "pattern": "5[,.]7\\s*%",
+          "description": "variação de 5,7%"
+        },
+        {
+          "pattern": "queda|caiu|recu|redu[cç]|diminui|menor|-[ ]*5[,.]7",
+          "description": "direção de queda"
+        }
+      ],
+      "evaluation_note": "Mesmos fatos pedidos na pergunta original. Os padrões são triagem; moeda, sentido, completude, fontes e afirmações adicionais também serão revisados."
+    },
+    {
+      "id": "Q18",
+      "pair": "P09",
+      "type": "parafrase",
+      "question": "Quanto a mineradora VALE3 ganhou no início de 2026 e quanto esse ganho cresceu em um ano?",
+      "target_doc": "N312",
+      "expected_answer": "US$ 1,9 bilhão, alta de 36% ante 2025.",
+      "evidence_substrings": [
+        "lucro líquido de US$ 1,9 bilhão no primeiro trimestre de 2026, alta de 36% ante 2025."
+      ],
+      "generation": true,
+      "annotation": "Codex (IA), após leitura do texto. Fonte-alvo conhecida; sem anotação humana independente e sem julgamento exaustivo das demais notícias.",
+      "cohort": "comparacao_original",
+      "answerable": true,
+      "required_facts": [
+        {
+          "pattern": "1[,.]9\\s*(?:bilh|bi\\b)",
+          "description": "lucro de US$ 1,9 bilhão"
+        },
+        {
+          "pattern": "36\\s*%",
+          "description": "alta de 36%"
+        }
+      ],
+      "evaluation_note": "Mesmos fatos pedidos na pergunta original. Os padrões são triagem; moeda, sentido, completude, fontes e afirmações adicionais também serão revisados."
+    },
+    {
+      "id": "Q19",
+      "pair": null,
+      "type": "fora_da_base",
+      "question": "Qual foi o fechamento do IFIX em 7 de dezembro de 2026?",
+      "target_doc": null,
+      "expected_answer": "Não há informação suficiente na base fornecida.",
+      "evidence_substrings": [],
+      "generation": true,
+      "annotation": "Controle negativo: data posterior ao recorte ou assunto fora do domínio.",
+      "cohort": "comparacao_original",
+      "answerable": false,
+      "required_facts": [],
+      "evaluation_note": "Mesmos fatos pedidos na pergunta original. Os padrões são triagem; moeda, sentido, completude, fontes e afirmações adicionais também serão revisados."
+    },
+    {
+      "id": "Q20",
+      "pair": null,
+      "type": "fora_da_base",
+      "question": "Qual é a receita de bolo de cenoura com cobertura de chocolate?",
+      "target_doc": null,
+      "expected_answer": "Não há informação suficiente na base fornecida.",
+      "evidence_substrings": [],
+      "generation": true,
+      "annotation": "Controle negativo: data posterior ao recorte ou assunto fora do domínio.",
+      "cohort": "comparacao_original",
+      "answerable": false,
+      "required_facts": [],
+      "evaluation_note": "Mesmos fatos pedidos na pergunta original. Os padrões são triagem; moeda, sentido, completude, fontes e afirmações adicionais também serão revisados."
+    },
+    {
+      "id": "S01",
+      "question": "Qual é o valor por cota e a data-base do dividendo do XPML11 com pagamento em 23 de outubro de 2026?",
+      "target_doc": "N004",
+      "answerable": true,
+      "expected_answer": "R$ 0,92 por cota; data-base 16/10/2026.",
+      "required_facts": [
+        {
+          "pattern": "0[,.]92",
+          "description": "R$ 0,92 por cota"
+        },
+        {
+          "pattern": "16\\s+(?:de\\s+)?outubro(?:\\s+de)?\\s+2026|16/10/2026|2026-10-16",
+          "description": "data-base 16/10/2026"
+        }
+      ],
+      "cohort": "complementar",
+      "evidence_substrings": [
+        "distribuição de R$ 0,92 por cota",
+        "16 de outubro de 2026"
+      ],
+      "annotation": "Elaborada por Codex após leitura da base e antes de executar as condições v2. Sem anotador humano independente."
+    },
+    {
+      "id": "S02",
+      "question": "Na regularização anunciada pelo SEQR11 em 9 de outubro de 2026, qual empresa pagou as pendências e quais débitos foram quitados?",
+      "target_doc": "N034",
+      "answerable": true,
+      "expected_answer": "Atento Brasil; aluguéis atrasados e IPTU.",
+      "required_facts": [
+        {
+          "pattern": "atento",
+          "description": "Atento Brasil"
+        },
+        {
+          "pattern": "alugue|alugu[eé]is",
+          "description": "aluguéis"
+        },
+        {
+          "pattern": "iptu|imposto predial",
+          "description": "IPTU"
+        }
+      ],
+      "cohort": "complementar",
+      "evidence_substrings": [
+        "Atento Brasil regularizou todas as pendências",
+        "aluguéis em atraso",
+        "Imposto Predial e Territorial Urbano (IPTU)"
+      ],
+      "annotation": "Elaborada por Codex após leitura da base e antes de executar as condições v2. Sem anotador humano independente."
+    },
+    {
+      "id": "S03",
+      "question": "Por qual valor o TRXF11 vendeu os 15 imóveis ao BRC e qual era o lucro estimado por cota?",
+      "target_doc": "N085",
+      "answerable": true,
+      "expected_answer": "R$ 207,25 milhões; lucro estimado de R$ 0,51 por cota.",
+      "required_facts": [
+        {
+          "pattern": "207[,.]25\\s*(?:milh|mi\\b)",
+          "description": "R$ 207,25 milhões"
+        },
+        {
+          "pattern": "0[,.]51",
+          "description": "lucro estimado de R$ 0,51 por cota"
+        }
+      ],
+      "cohort": "complementar",
+      "evidence_substrings": [
+        "15 imóveis por R$ 207,25 milhões",
+        "R$ 0,51 por cota"
+      ],
+      "annotation": "Elaborada por Codex após leitura da base e antes de executar as condições v2. Sem anotador humano independente."
+    },
+    {
+      "id": "S04",
+      "question": "Na notícia de 14 de outubro de 2026 sobre a Petrobras, quanto a companhia recebeu em subvenções e qual valor em dólares tinha direito a receber por acordos?",
+      "target_doc": "N103",
+      "answerable": true,
+      "expected_answer": "Cerca de R$ 2,8 bilhões em subvenções; aproximadamente US$ 859 milhões por acordos.",
+      "required_facts": [
+        {
+          "pattern": "2[,.]8\\s*(?:bilh|bi\\b)",
+          "description": "R$ 2,8 bilhões em subvenções"
+        },
+        {
+          "pattern": "859\\s*(?:milh|mi\\b)",
+          "description": "US$ 859 milhões por acordos"
+        }
+      ],
+      "cohort": "complementar",
+      "evidence_substrings": [
+        "R$ 2,8 bilhões em subvenções",
+        "US$ 859 milhões"
+      ],
+      "annotation": "Elaborada por Codex após leitura da base e antes de executar as condições v2. Sem anotador humano independente."
+    },
+    {
+      "id": "S05",
+      "question": "Qual foi o lucro líquido do Fleury no segundo trimestre de 2026 e qual o valor de JCP aprovado junto ao balanço?",
+      "target_doc": "N128",
+      "answerable": true,
+      "expected_answer": "Lucro de R$ 221,9 milhões; JCP de R$ 217,8 milhões.",
+      "required_facts": [
+        {
+          "pattern": "221[,.]9\\s*(?:milh|mi\\b)",
+          "description": "lucro de R$ 221,9 milhões"
+        },
+        {
+          "pattern": "217[,.]8\\s*(?:milh|mi\\b)",
+          "description": "JCP de R$ 217,8 milhões"
+        }
+      ],
+      "cohort": "complementar",
+      "evidence_substrings": [
+        "lucro líquido somou R$ 221,9 milhões",
+        "R$ 217,8 milhões em juros sobre capital próprio"
+      ],
+      "annotation": "Elaborada por Codex após leitura da base e antes de executar as condições v2. Sem anotador humano independente."
+    },
+    {
+      "id": "S06",
+      "question": "Qual o rendimento por cota do VGIA11 em junho de 2026 e em quais datas foram definidos a data-base e o pagamento?",
+      "target_doc": "N246",
+      "answerable": true,
+      "expected_answer": "R$ 0,13 por cota; data-base 11/06/2026; pagamento 18/06/2026.",
+      "required_facts": [
+        {
+          "pattern": "0[,.]13",
+          "description": "R$ 0,13 por cota"
+        },
+        {
+          "pattern": "11\\s+(?:de\\s+)?junho(?:\\s+de)?\\s+2026|11/06/2026|2026-06-11",
+          "description": "data-base 11/06/2026"
+        },
+        {
+          "pattern": "18\\s+(?:de\\s+)?junho(?:\\s+de)?\\s+2026|18/06/2026|2026-06-18",
+          "description": "pagamento 18/06/2026"
+        }
+      ],
+      "cohort": "complementar",
+      "evidence_substrings": [
+        "R$ 0,13 por cota",
+        "11 de junho de 2026",
+        "18 de junho de 2026"
+      ],
+      "annotation": "Elaborada por Codex após leitura da base e antes de executar as condições v2. Sem anotador humano independente."
+    },
+    {
+      "id": "S07",
+      "question": "Na notícia sobre a regularização anunciada pelo SEQR11 em 9 de outubro de 2026, qual foi o montante total pago pela Atento?",
+      "target_doc": "N034",
+      "answerable": false,
+      "expected_answer": "A notícia não informa o montante total pago.",
+      "required_facts": [],
+      "cohort": "complementar",
+      "evidence_substrings": [
+        "O documento não informa o montante total recebido"
+      ],
+      "annotation": "Elaborada por Codex após leitura da base e antes de executar as condições v2. Sem anotador humano independente."
+    },
+    {
+      "id": "S08",
+      "question": "Qual foi o lucro líquido recorrente do Itaú no segundo trimestre de 2027?",
+      "target_doc": null,
+      "answerable": false,
+      "expected_answer": "As fontes fornecidas não informam esse resultado de 2027.",
+      "required_facts": [],
+      "cohort": "complementar",
+      "evidence_substrings": [],
+      "annotation": "Elaborada por Codex após leitura da base e antes de executar as condições v2. Sem anotador humano independente."
+    }
+  ],
+  "comparison": "Seis perguntas respondíveis e dois controles originais; seis perguntas respondíveis em outras notícias e dois controles complementares.",
+  "criteria": "Completa exige todos os fatos pedidos, moeda e direção corretas, sem afirmações financeiras incompatíveis, com citação reconhecível de fonte fornecida. Cobertura por regex é triagem, não veredito factual automático.",
+  "limitations": "Conjunto exploratório escrito com IA; as novas perguntas foram congeladas antes desta execução, mas não constituem teste cego ou validação humana independente."
+}

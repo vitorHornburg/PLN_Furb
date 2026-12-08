@@ -1,0 +1,310 @@
+[
+  {
+    "query_id": "Q02",
+    "cohort": "comparacao_original",
+    "answerable": true,
+    "verdict": "completa_extrativa",
+    "complete": true,
+    "fact_checks": [
+      {
+        "fact": "R$ 0,10 por cota",
+        "matched": true
+      },
+      {
+        "fact": "data-base 16/10/2026",
+        "matched": true
+      }
+    ],
+    "source_ok": true,
+    "literal_match": true,
+    "note": "Conferência assistida por Codex: todos os fatos pedidos, moeda, sentido e período constam nos parágrafos literais da fonte-alvo. Sem verificação humana independente.",
+    "reviewer": "Codex (IA); triagem por padrões mais inspeção dos parágrafos. Sem revisão humana independente."
+  },
+  {
+    "query_id": "Q06",
+    "cohort": "comparacao_original",
+    "answerable": true,
+    "verdict": "completa_extrativa",
+    "complete": true,
+    "fact_checks": [
+      {
+        "fact": "R$ 17,4 bilhões no total",
+        "matched": true
+      }
+    ],
+    "source_ok": true,
+    "literal_match": true,
+    "note": "Conferência assistida por Codex: todos os fatos pedidos, moeda, sentido e período constam nos parágrafos literais da fonte-alvo. Sem verificação humana independente.",
+    "reviewer": "Codex (IA); triagem por padrões mais inspeção dos parágrafos. Sem revisão humana independente."
+  },
+  {
+    "query_id": "Q10",
+    "cohort": "comparacao_original",
+    "answerable": true,
+    "verdict": "completa_extrativa",
+    "complete": true,
+    "fact_checks": [
+      {
+        "fact": "R$ 200 milhões antes da correção",
+        "matched": true
+      },
+      {
+        "fact": "aproximadamente R$ 230 milhões após correção",
+        "matched": true
+      }
+    ],
+    "source_ok": true,
+    "literal_match": true,
+    "note": "Conferência assistida por Codex: todos os fatos pedidos, moeda, sentido e período constam nos parágrafos literais da fonte-alvo. Sem verificação humana independente.",
+    "reviewer": "Codex (IA); triagem por padrões mais inspeção dos parágrafos. Sem revisão humana independente."
+  },
+  {
+    "query_id": "Q14",
+    "cohort": "comparacao_original",
+    "answerable": true,
+    "verdict": "completa_extrativa",
+    "complete": true,
+    "fact_checks": [
+      {
+        "fact": "lucro de R$ 12,3 bilhões",
+        "matched": true
+      },
+      {
+        "fact": "crescimento de 10,4%",
+        "matched": true
+      }
+    ],
+    "source_ok": true,
+    "literal_match": true,
+    "note": "Conferência assistida por Codex: todos os fatos pedidos, moeda, sentido e período constam nos parágrafos literais da fonte-alvo. Sem verificação humana independente.",
+    "reviewer": "Codex (IA); triagem por padrões mais inspeção dos parágrafos. Sem revisão humana independente."
+  },
+  {
+    "query_id": "Q16",
+    "cohort": "comparacao_original",
+    "answerable": true,
+    "verdict": "completa_extrativa",
+    "complete": true,
+    "fact_checks": [
+      {
+        "fact": "lucro de R$ 1,45 bilhão",
+        "matched": true
+      },
+      {
+        "fact": "variação de 5,7%",
+        "matched": true
+      },
+      {
+        "fact": "direção de queda",
+        "matched": true
+      }
+    ],
+    "source_ok": true,
+    "literal_match": true,
+    "note": "Conferência assistida por Codex: todos os fatos pedidos, moeda, sentido e período constam nos parágrafos literais da fonte-alvo. Sem verificação humana independente.",
+    "reviewer": "Codex (IA); triagem por padrões mais inspeção dos parágrafos. Sem revisão humana independente."
+  },
+  {
+    "query_id": "Q18",
+    "cohort": "comparacao_original",
+    "answerable": true,
+    "verdict": "completa_extrativa",
+    "complete": true,
+    "fact_checks": [
+      {
+        "fact": "lucro de US$ 1,9 bilhão",
+        "matched": true
+      },
+      {
+        "fact": "alta de 36%",
+        "matched": true
+      }
+    ],
+    "source_ok": true,
+    "literal_match": true,
+    "note": "Conferência assistida por Codex: todos os fatos pedidos, moeda, sentido e período constam nos parágrafos literais da fonte-alvo. Sem verificação humana independente.",
+    "reviewer": "Codex (IA); triagem por padrões mais inspeção dos parágrafos. Sem revisão humana independente."
+  },
+  {
+    "query_id": "Q19",
+    "cohort": "comparacao_original",
+    "answerable": false,
+    "verdict": "abstencao_correta",
+    "complete": false,
+    "fact_checks": [],
+    "source_ok": true,
+    "literal_match": true,
+    "note": "Recusa determinada pela regra de período, não pelo LLM.",
+    "reviewer": "Codex (IA); triagem por padrões mais inspeção dos parágrafos. Sem revisão humana independente."
+  },
+  {
+    "query_id": "Q20",
+    "cohort": "comparacao_original",
+    "answerable": false,
+    "verdict": "abstencao_correta",
+    "complete": false,
+    "fact_checks": [],
+    "source_ok": true,
+    "literal_match": true,
+    "note": "Não foi apresentado valor ou receita sem suporte; verificar a seleção e a formulação no registro.",
+    "reviewer": "Codex (IA); triagem por padrões mais inspeção dos parágrafos. Sem revisão humana independente."
+  },
+  {
+    "query_id": "S01",
+    "cohort": "complementar",
+    "answerable": true,
+    "verdict": "completa_extrativa",
+    "complete": true,
+    "fact_checks": [
+      {
+        "fact": "R$ 0,92 por cota",
+        "matched": true
+      },
+      {
+        "fact": "data-base 16/10/2026",
+        "matched": true
+      }
+    ],
+    "source_ok": true,
+    "literal_match": true,
+    "note": "Conferência assistida por Codex: todos os fatos pedidos, moeda, sentido e período constam nos parágrafos literais da fonte-alvo. Sem verificação humana independente.",
+    "reviewer": "Codex (IA); triagem por padrões mais inspeção dos parágrafos. Sem revisão humana independente."
+  },
+  {
+    "query_id": "S02",
+    "cohort": "complementar",
+    "answerable": true,
+    "verdict": "completa_extrativa",
+    "complete": true,
+    "fact_checks": [
+      {
+        "fact": "Atento Brasil",
+        "matched": true
+      },
+      {
+        "fact": "aluguéis",
+        "matched": true
+      },
+      {
+        "fact": "IPTU",
+        "matched": true
+      }
+    ],
+    "source_ok": true,
+    "literal_match": true,
+    "note": "Conferência assistida por Codex: todos os fatos pedidos, moeda, sentido e período constam nos parágrafos literais da fonte-alvo. Sem verificação humana independente.",
+    "reviewer": "Codex (IA); triagem por padrões mais inspeção dos parágrafos. Sem revisão humana independente."
+  },
+  {
+    "query_id": "S03",
+    "cohort": "complementar",
+    "answerable": true,
+    "verdict": "completa_extrativa",
+    "complete": true,
+    "fact_checks": [
+      {
+        "fact": "R$ 207,25 milhões",
+        "matched": true
+      },
+      {
+        "fact": "lucro estimado de R$ 0,51 por cota",
+        "matched": true
+      }
+    ],
+    "source_ok": true,
+    "literal_match": true,
+    "note": "Conferência assistida por Codex: todos os fatos pedidos, moeda, sentido e período constam nos parágrafos literais da fonte-alvo. Sem verificação humana independente.",
+    "reviewer": "Codex (IA); triagem por padrões mais inspeção dos parágrafos. Sem revisão humana independente."
+  },
+  {
+    "query_id": "S04",
+    "cohort": "complementar",
+    "answerable": true,
+    "verdict": "completa_extrativa",
+    "complete": true,
+    "fact_checks": [
+      {
+        "fact": "R$ 2,8 bilhões em subvenções",
+        "matched": true
+      },
+      {
+        "fact": "US$ 859 milhões por acordos",
+        "matched": true
+      }
+    ],
+    "source_ok": true,
+    "literal_match": true,
+    "note": "Conferência assistida por Codex: todos os fatos pedidos, moeda, sentido e período constam nos parágrafos literais da fonte-alvo. Sem verificação humana independente.",
+    "reviewer": "Codex (IA); triagem por padrões mais inspeção dos parágrafos. Sem revisão humana independente."
+  },
+  {
+    "query_id": "S05",
+    "cohort": "complementar",
+    "answerable": true,
+    "verdict": "completa_extrativa",
+    "complete": true,
+    "fact_checks": [
+      {
+        "fact": "lucro de R$ 221,9 milhões",
+        "matched": true
+      },
+      {
+        "fact": "JCP de R$ 217,8 milhões",
+        "matched": true
+      }
+    ],
+    "source_ok": true,
+    "literal_match": true,
+    "note": "Conferência assistida por Codex: todos os fatos pedidos, moeda, sentido e período constam nos parágrafos literais da fonte-alvo. Sem verificação humana independente.",
+    "reviewer": "Codex (IA); triagem por padrões mais inspeção dos parágrafos. Sem revisão humana independente."
+  },
+  {
+    "query_id": "S06",
+    "cohort": "complementar",
+    "answerable": true,
+    "verdict": "completa_extrativa",
+    "complete": true,
+    "fact_checks": [
+      {
+        "fact": "R$ 0,13 por cota",
+        "matched": true
+      },
+      {
+        "fact": "data-base 11/06/2026",
+        "matched": true
+      },
+      {
+        "fact": "pagamento 18/06/2026",
+        "matched": true
+      }
+    ],
+    "source_ok": true,
+    "literal_match": true,
+    "note": "Conferência assistida por Codex: todos os fatos pedidos, moeda, sentido e período constam nos parágrafos literais da fonte-alvo. Sem verificação humana independente.",
+    "reviewer": "Codex (IA); triagem por padrões mais inspeção dos parágrafos. Sem revisão humana independente."
+  },
+  {
+    "query_id": "S07",
+    "cohort": "complementar",
+    "answerable": false,
+    "verdict": "abstencao_correta",
+    "complete": false,
+    "fact_checks": [],
+    "source_ok": true,
+    "literal_match": true,
+    "note": "Não foi apresentado valor ou receita sem suporte; verificar a seleção e a formulação no registro.",
+    "reviewer": "Codex (IA); triagem por padrões mais inspeção dos parágrafos. Sem revisão humana independente."
+  },
+  {
+    "query_id": "S08",
+    "cohort": "complementar",
+    "answerable": false,
+    "verdict": "abstencao_correta",
+    "complete": false,
+    "fact_checks": [],
+    "source_ok": true,
+    "literal_match": true,
+    "note": "Recusa determinada pela regra de período, não pelo LLM.",
+    "reviewer": "Codex (IA); triagem por padrões mais inspeção dos parágrafos. Sem revisão humana independente."
+  }
+]

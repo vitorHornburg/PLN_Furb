@@ -1,0 +1,42 @@
+{
+  "updated_utc": "2026-12-07T23:38:38.461362+00:00",
+  "device": "mps",
+  "python": "3.13.14",
+  "versions": {
+    "torch": "2.15.0",
+    "transformers": "4.57.6",
+    "numpy": "2.5.5"
+  },
+  "source_code_sha256": "6705a7548588e338eb3b0df34e4eb584e8d60e6e5dc946ad9ce5860997f6b3cb",
+  "protocol_sha256": "e7234889cac8d4c861d6f4c3a00314389dc425c273f27d7a7b8ceb1e8ea0794c",
+  "baseline_preserved": true,
+  "new_context": "Top 2 notícias pelo mesmo ranking E5; título, data e corpo de até 2600 tokens Qwen por notícia.",
+  "seed": 42,
+  "do_sample": false,
+  "parameter_counts_this_stage": {
+    "Qwen/Qwen2.5-0.5B-Instruct": 494032768
+  },
+  "model_sources": {
+    "old": {
+      "id": "Qwen/Qwen2.5-0.5B-Instruct",
+      "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+      "files": [
+        "config.json",
+        "generation_config.json",
+        "merges.txt",
+        "model.safetensors",
+        "tokenizer.json",
+        "tokenizer_config.json",
+        "vocab.json"
+      ]
+    },
+    "new": null
+  },
+  "conditions_completed": {
+    "baseline_v1_salvo": 8,
+    "qwen15_contexto_antigo": 8,
+    "qwen15_contexto_ampliado": 16,
+    "qwen05_contexto_ampliado": 8
+  },
+  "limitations": "Mudanças de contexto, prompt e limite de geração são combinadas na condição ampliada. O modelo 1.5B usa float16 no MPS; baseline 0.5B usa float32. Não é experimento cego nem anotação humana independente."
+}

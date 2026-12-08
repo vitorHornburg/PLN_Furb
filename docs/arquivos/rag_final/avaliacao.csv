@@ -1,0 +1,17 @@
+query_id,cohort,answerable,verdict,complete,source_ok,literal_match,note
+Q02,comparacao_original,True,completa_extrativa,True,True,True,"Conferência assistida por Codex: todos os fatos pedidos, moeda, sentido e período constam nos parágrafos literais da fonte-alvo. Sem verificação humana independente."
+Q06,comparacao_original,True,completa_extrativa,True,True,True,"Conferência assistida por Codex: todos os fatos pedidos, moeda, sentido e período constam nos parágrafos literais da fonte-alvo. Sem verificação humana independente."
+Q10,comparacao_original,True,completa_extrativa,True,True,True,"Conferência assistida por Codex: todos os fatos pedidos, moeda, sentido e período constam nos parágrafos literais da fonte-alvo. Sem verificação humana independente."
+Q14,comparacao_original,True,completa_extrativa,True,True,True,"Conferência assistida por Codex: todos os fatos pedidos, moeda, sentido e período constam nos parágrafos literais da fonte-alvo. Sem verificação humana independente."
+Q16,comparacao_original,True,completa_extrativa,True,True,True,"Conferência assistida por Codex: todos os fatos pedidos, moeda, sentido e período constam nos parágrafos literais da fonte-alvo. Sem verificação humana independente."
+Q18,comparacao_original,True,completa_extrativa,True,True,True,"Conferência assistida por Codex: todos os fatos pedidos, moeda, sentido e período constam nos parágrafos literais da fonte-alvo. Sem verificação humana independente."
+Q19,comparacao_original,False,abstencao_correta,False,True,True,"Recusa determinada pela regra de período, não pelo LLM."
+Q20,comparacao_original,False,abstencao_correta,False,True,True,Não foi apresentado valor ou receita sem suporte; verificar a seleção e a formulação no registro.
+S01,complementar,True,completa_extrativa,True,True,True,"Conferência assistida por Codex: todos os fatos pedidos, moeda, sentido e período constam nos parágrafos literais da fonte-alvo. Sem verificação humana independente."
+S02,complementar,True,completa_extrativa,True,True,True,"Conferência assistida por Codex: todos os fatos pedidos, moeda, sentido e período constam nos parágrafos literais da fonte-alvo. Sem verificação humana independente."
+S03,complementar,True,completa_extrativa,True,True,True,"Conferência assistida por Codex: todos os fatos pedidos, moeda, sentido e período constam nos parágrafos literais da fonte-alvo. Sem verificação humana independente."
+S04,complementar,True,completa_extrativa,True,True,True,"Conferência assistida por Codex: todos os fatos pedidos, moeda, sentido e período constam nos parágrafos literais da fonte-alvo. Sem verificação humana independente."
+S05,complementar,True,completa_extrativa,True,True,True,"Conferência assistida por Codex: todos os fatos pedidos, moeda, sentido e período constam nos parágrafos literais da fonte-alvo. Sem verificação humana independente."
+S06,complementar,True,completa_extrativa,True,True,True,"Conferência assistida por Codex: todos os fatos pedidos, moeda, sentido e período constam nos parágrafos literais da fonte-alvo. Sem verificação humana independente."
+S07,complementar,False,abstencao_correta,False,True,True,Não foi apresentado valor ou receita sem suporte; verificar a seleção e a formulação no registro.
+S08,complementar,False,abstencao_correta,False,True,True,"Recusa determinada pela regra de período, não pelo LLM."

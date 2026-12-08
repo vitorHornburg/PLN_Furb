@@ -1,0 +1,59 @@
+{
+  "created_utc": "2026-12-07T23:40:39.319290+00:00",
+  "evaluation_sha256": "e7234889cac8d4c861d6f4c3a00314389dc425c273f27d7a7b8ceb1e8ea0794c",
+  "code_sha256": "e6437e805560d50ae903ffb9d08f266fffe2b8503baf33c92ae091713fa15417",
+  "model": {
+    "id": "Qwen/Qwen2.5-1.5B-Instruct",
+    "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+    "local": true,
+    "quantized": false,
+    "files": [
+      "config.json",
+      "generation_config.json",
+      "merges.txt",
+      "model.safetensors",
+      "tokenizer.json",
+      "tokenizer_config.json",
+      "vocab.json"
+    ],
+    "weight_sha256": {
+      "model.safetensors": "dd924a11b4c220f385b51ffa522daea7c9f3d850e31b162bb5661df483c6d3ee"
+    }
+  },
+  "device": "mps",
+  "dtype": "torch.float16",
+  "context_top_k_docs": 1,
+  "max_context_tokens": 1400,
+  "max_new_tokens": 256,
+  "do_sample": false,
+  "max_attempts": 2,
+  "generation_constraints": "JSON Schema; fontes enum limitada ao ID recuperado; máximo uma fonte.",
+  "guard": "Consulta de fechamento ou resultado realizado de período posterior ao fim da base; não aplicado a previsões ou pagamentos futuros.",
+  "versions": {
+    "torch": "2.15.0",
+    "transformers": "4.57.6",
+    "lm-format-enforcer": "0.11.3",
+    "numpy": "2.5.5"
+  },
+  "note": "Revisão desenvolvida após observar erros na v2. Mesmas perguntas de desenvolvimento, sem validação cega ou humana independente.",
+  "ended_utc": "2026-12-07T23:48:06.050984+00:00",
+  "outputs": 16,
+  "model_calls": 19,
+  "period_guard_outputs": 2,
+  "validation_fallbacks": 4,
+  "finalizer": {
+    "executed_utc": "2026-12-08T00:10:18.337168+00:00",
+    "code_sha256": "e0dbb73976afc75e32b4a4061371c7c67866f850c6f26bf7de7ae85e5240d2f5",
+    "coverage_sha256": "8de389d6d053f248bad6d4ddde499489dacd71dba3e487fb9d952157ab0c32a8",
+    "new_model_calls": 0,
+    "uses_saved_run": "rag_v3",
+    "response": "Extração literal por código, com rascunho do Qwen como expansão de consulta. Não é síntese livre nem seleção de parágrafos pelo LLM.",
+    "development_note": "Implementado após observar v2, v3 e quatro saídas parciais de v4. Todos os exemplos são de desenvolvimento, sem teste cego. Não recebe rótulos/gabaritos na função finalize."
+  },
+  "incomplete_experiment": {
+    "folder": "rag_v4",
+    "completed_outputs": 4,
+    "note": "Seleção de IDs pelo modelo não concluída; travou em Q16 nas tentativas MPS e CPU. Não usada como execução final, sem completar registros artificialmente."
+  },
+  "validation_fallbacks_note": "Este campo pertence ao rascunho v3; o finalizador extrativo trata essas falhas buscando parágrafos, sem alterar as tentativas."
+}

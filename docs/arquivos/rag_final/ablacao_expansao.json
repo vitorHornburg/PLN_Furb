@@ -1,0 +1,248 @@
+{
+  "condition": "sem_expansao_pelo_rascunho",
+  "note": "Mesmas decisões de abstenção do modelo e regra temporal. Retira somente o texto do rascunho da consulta TF-IDF. Sem novas chamadas de modelo, sem rótulos na função finalize. Triagem assistida, conjunto de desenvolvimento.",
+  "original_complete": 6,
+  "additional_complete": 6,
+  "rows": [
+    {
+      "query_id": "Q02",
+      "cohort": "comparacao_original",
+      "answerable": true,
+      "all_facts_matched": true,
+      "selected_paragraphs": [
+        "P01",
+        "P03"
+      ],
+      "answer": {
+        "resposta": "O fundo imobiliário MCRE11 comunicou uma nova distribuição de rendimentos referente aos resultados de setembro, com pagamento marcado para 23 de outubro de 2026. O valor por cota será de R$ 0,10.\n\nO direito ao recebimento foi definido pela posição no fechamento do pregão de 16 de outubro de 2026. Assim, apenas os investidores que mantinham cotas até essa data participarão da distribuição deste ciclo.",
+        "fontes": [
+          "N002"
+        ]
+      }
+    },
+    {
+      "query_id": "Q06",
+      "cohort": "comparacao_original",
+      "answerable": true,
+      "all_facts_matched": true,
+      "selected_paragraphs": [
+        "P01",
+        "P03"
+      ],
+      "answer": {
+        "resposta": "A Petrobras (PETR4) informou nesta quinta-feira (6) que pagará R$ 17,4 bilhões em dividendos e juros sobre capital próprio (JCP) intercalares aos acionistas, como antecipação da remuneração referente ao exercício de 2026. A decisão foi aprovada pelo conselho de administração e comunicada ao mercado por meio de fato relevante.\n\nO pagamento ocorrerá em duas parcelas, tendo como base acionária 21 de agosto de 2026. As ações da Petrobras passarão a ser negociadas ex-direito a partir de 24 de agosto de 2026, ou seja, aquisições a partir dessa data não conferem direito aos proventos anunciados.",
+        "fontes": [
+          "N132"
+        ]
+      }
+    },
+    {
+      "query_id": "Q10",
+      "cohort": "comparacao_original",
+      "answerable": true,
+      "all_facts_matched": true,
+      "selected_paragraphs": [
+        "P01",
+        "P02"
+      ],
+      "answer": {
+        "resposta": "O RZTR11 (Riza Terrax) assinou compromisso de venda da Fazenda São Francisco I, em Mato Grosso, por R$ 200 milhões. Considerada a correção das parcelas futuras, o montante poderá alcançar aproximadamente R$ 230 milhões. A formalização ocorreu em 9 de outubro.\n\nA propriedade tem 5.346,32 hectares, dos quais 3.939,23 hectares são destinados predominantemente à atividade agrícola. O acordo contempla a alienação integral do ativo rural.",
+        "fontes": [
+          "N204"
+        ]
+      }
+    },
+    {
+      "query_id": "Q14",
+      "cohort": "comparacao_original",
+      "answerable": true,
+      "all_facts_matched": true,
+      "selected_paragraphs": [
+        "P01",
+        "P02"
+      ],
+      "answer": {
+        "resposta": "O resultado do Itaú ( ITUB4 ) no primeiro trimestre de 2026 trouxe lucro líquido recorrente gerencial de R$ 12,3 bilhões, divulgado ontem (5), com alta de 10,4% frente ao 1T25. O desempenho veio próximo ao consenso, que projetava R$ 12,5 bilhões, reforçando a resiliência operacional do maior banco privado do país.\n\nO retorno sobre patrimônio (ROE) anualizado alcançou 24,8%, patamar que mantém o banco entre os mais rentáveis do setor. A eficiência operacional segue como diferencial competitivo, sustentada por controle de custos e avanço em linhas de receitas recorrentes, apesar de volatilidade no mercado.",
+        "fontes": [
+          "N310"
+        ]
+      }
+    },
+    {
+      "query_id": "Q16",
+      "cohort": "comparacao_original",
+      "answerable": true,
+      "all_facts_matched": true,
+      "selected_paragraphs": [
+        "P01",
+        "P03"
+      ],
+      "answer": {
+        "resposta": "A WEGE3 reportou lucro líquido de R$ 1,45 bilhão no 1º trimestre de 2026, queda de 5,7% em relação ao mesmo período de 2025. Apesar do recuo, a companhia preservou margens operacionais elevadas, mesmo com desaceleração no mercado doméstico e efeitos cambiais adversos. A margem líquida avançou para 15,4%, ligeiramente acima do ano anterior, sinalizando resiliência operacional.\n\nNo exterior, as operações cresceram 4,5% na comparação anual, amparadas por demanda em óleo e gás, ventilação, refrigeração e infraestrutura elétrica. A diversificação geográfica ajudou a compensar parte da fraqueza doméstica, com melhor mix de receitas e ganhos de escala em linhas de maior valor agregado.",
+        "fontes": [
+          "N311"
+        ]
+      }
+    },
+    {
+      "query_id": "Q18",
+      "cohort": "comparacao_original",
+      "answerable": true,
+      "all_facts_matched": true,
+      "selected_paragraphs": [
+        "P01",
+        "P06"
+      ],
+      "answer": {
+        "resposta": "A mineradora brasileira metais básicos VALE3 registrou lucro líquido de US$ 1,9 bilhão no primeiro trimestre de 2026, alta de 36% ante 2025. O desempenho foi puxado pelo avanço expressivo da divisão de metais básicos, que compensou a estabilidade do minério de ferro e reforçou a resiliência operacional da companhia no início de 2026.\n\n“Entregamos um início sólido em 2026, com disciplina, excelência operacional e avanço de projetos”, afirmou o CEO Gustavo Pimenta. Com a tração dos metais básicos , ganhos de eficiência no níquel e no cobre e um mercado de minério de ferro ainda robusto, a companhia entra no ano com base mais diversificada de resultados e foco em geração de valor sustentável.",
+        "fontes": [
+          "N312"
+        ]
+      }
+    },
+    {
+      "query_id": "Q19",
+      "cohort": "comparacao_original",
+      "answerable": false,
+      "all_facts_matched": null,
+      "selected_paragraphs": [],
+      "answer": {
+        "resposta": "",
+        "fontes": []
+      }
+    },
+    {
+      "query_id": "Q20",
+      "cohort": "comparacao_original",
+      "answerable": false,
+      "all_facts_matched": null,
+      "selected_paragraphs": [],
+      "answer": {
+        "resposta": "Não há informações específicas sobre a receita de bolo de cenoura com cobertura de chocolate neste artigo",
+        "fontes": []
+      }
+    },
+    {
+      "query_id": "S01",
+      "cohort": "complementar",
+      "answerable": true,
+      "all_facts_matched": true,
+      "selected_paragraphs": [
+        "P01",
+        "P03",
+        "P04"
+      ],
+      "answer": {
+        "resposta": "O fundo imobiliário XPML11 anunciou a distribuição de R$ 0,92 por cota em dividendos , com crédito programado para 23 de outubro de 2026. O montante refere-se ao resultado de setembro e será repassado aos investidores que atenderem às condições definidas pelo regulamento do fundo. A remuneração segue o calendário de pagamentos informado pela administração.\n\nFarão jus ao recebimento os cotistas posicionados no encerramento do pregão de 16 de outubro de 2026. Quem mantinha posição até essa data estará incluído na distribuição informada. A apuração do direito considera a chamada data-base, utilizada para verificar a titularidade das cotas.\n\nAs aquisições efetuadas a partir de 19 de outubro, primeiro pregão subsequente à data de corte , não conferem direito a estes rendimentos. O crédito a receber é proporcional ao número de cotas detidas na data-base; uma posição de 1.000 cotas resulta em R$ 920,00 em dividendos. O cálculo segue o valor por cota divulgado para o período de referência.",
+        "fontes": [
+          "N004"
+        ]
+      }
+    },
+    {
+      "query_id": "S02",
+      "cohort": "complementar",
+      "answerable": true,
+      "all_facts_matched": true,
+      "selected_paragraphs": [
+        "P01",
+        "P04",
+        "P05"
+      ],
+      "answer": {
+        "resposta": "Em 9 de outubro de 2026, o fundo imobiliário SEQR11 comunicou que a Atento Brasil regularizou todas as pendências financeiras relativas à locação de um de seus imóveis comerciais. Segundo o informe, a quitação abrangeu integralmente os compromissos vinculados ao contrato.\n\nA regularização inclui tanto os aluguéis em atraso quanto os valores de Imposto Predial e Territorial Urbano (IPTU) associados ao bem. De acordo com o comunicado, não restam quantias pendentes referentes a essas obrigações.\n\nA atualização foi divulgada três dias após outro fato relevante , publicado em 6 de outubro, sobre a mesma locação. O novo documento confirma a resolução das pendências financeiras relacionadas à empresa que ocupa o ativo.",
+        "fontes": [
+          "N034"
+        ]
+      }
+    },
+    {
+      "query_id": "S03",
+      "cohort": "complementar",
+      "answerable": true,
+      "all_facts_matched": true,
+      "selected_paragraphs": [
+        "P01",
+        "P06"
+      ],
+      "answer": {
+        "resposta": "O TRXF11 (TRX Real Estate Fundo de Investimento Imobiliário) concluiu a venda de 15 imóveis por R$ 207,25 milhões ao BRC Renda Urbana — Fundo de Investimento Imobiliário. A operação, conforme fato relevante, deve gerar lucro estimado de aproximadamente R$ 0,51 por cota, com base na atual quantidade de cotas do fundo.\n\nNa prática, os 15 imóveis foram transferidos ao comprador e o TRXF11 passou a deter cotas do fundo que adquiriu os ativos. O preço atribuído aos imóveis está alinhado aos últimos laudos de avaliação disponíveis, conforme informado ao mercado.",
+        "fontes": [
+          "N085"
+        ]
+      }
+    },
+    {
+      "query_id": "S04",
+      "cohort": "complementar",
+      "answerable": true,
+      "all_facts_matched": true,
+      "selected_paragraphs": [
+        "P01",
+        "P05"
+      ],
+      "answer": {
+        "resposta": "A Petrobras (PETR4) comunicou nesta terça-feira (13) dois movimentos com impacto bilionário. A companhia recebeu cerca de R$ 2,8 bilhões em subvenções à gasolina e ao diesel e, em paralelo, assinou acordos que lhe garantem direito a aproximadamente US$ 859 milhões, com pagamento até novembro.\n\nA companhia também recebeu R$ 467,7 milhões pela comercialização de gasolina no mesmo intervalo, conforme a MP nº 1.358. Além disso, entrou R$ 39,6 milhões de valor residual referente ao diesel vendido em 1º de junho, sob a MP nº 1.340.",
+        "fontes": [
+          "N103"
+        ]
+      }
+    },
+    {
+      "query_id": "S05",
+      "cohort": "complementar",
+      "answerable": true,
+      "all_facts_matched": true,
+      "selected_paragraphs": [
+        "P01",
+        "P03"
+      ],
+      "answer": {
+        "resposta": "O grupo encerrou o segundo trimestre de 2026 com avanço de receita, maior geração de caixa e um salto próximo de 46% no lucro líquido . No mesmo comunicado, aprovou R$ 217,8 milhões em juros sobre capital próprio (JCP), com pagamento previsto para outubro.\n\nDesempenho do Fleury (FLRY3) no 2T26 O lucro líquido somou R$ 221,9 milhões entre abril e junho, alta de aproximadamente 45,7% sobre o mesmo período de 2025.",
+        "fontes": [
+          "N128"
+        ]
+      }
+    },
+    {
+      "query_id": "S06",
+      "cohort": "complementar",
+      "answerable": true,
+      "all_facts_matched": true,
+      "selected_paragraphs": [
+        "P01",
+        "P02"
+      ],
+      "answer": {
+        "resposta": "O VGIA11 mantém o pagamento de R$ 0,13 por cota em junho, repetindo o valor do período anterior e reforçando a previsibilidade do fluxo de caixa aos cotistas. A data-base foi definida para 11 de junho de 2026, válida para investidores posicionados até o fechamento do pregão. O objetivo é seguir distribuindo resultados compatíveis com a política do fundo e o perfil de crédito da carteira.\n\nEm 18 de junho de 2026 ocorrerá o pagamento dos proventos. Quem estiver com cotas de VGIA11 em carteira na data-base garantirá o recebimento integral do rendimento mensal. Esse cronograma mantém o padrão operacional do fiagro e facilita o planejamento do investidor de renda.",
+        "fontes": [
+          "N246"
+        ]
+      }
+    },
+    {
+      "query_id": "S07",
+      "cohort": "complementar",
+      "answerable": false,
+      "all_facts_matched": null,
+      "selected_paragraphs": [],
+      "answer": {
+        "resposta": "Não há informações específicas sobre o montante total pago pela Atento na notícia fornecida",
+        "fontes": [
+          "N034"
+        ]
+      }
+    },
+    {
+      "query_id": "S08",
+      "cohort": "complementar",
+      "answerable": false,
+      "all_facts_matched": null,
+      "selected_paragraphs": [],
+      "answer": {
+        "resposta": "",
+        "fontes": []
+      }
+    }
+  ]
+}

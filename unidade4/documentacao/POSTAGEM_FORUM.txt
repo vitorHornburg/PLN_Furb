@@ -1,0 +1,12 @@
+Busca de notícias financeiras com TF-IDF, embeddings e RAG
+
+Equipe: Marcos Borgert e Vitor Gustavo Hornburg
+Modalidade A: pôster digital
+
+Pôster: https://vitorhornburg.github.io/PLN_Furb/
+Repositório: https://github.com/vitorHornburg/PLN_Furb/
+
+Resumo
+Reutilizamos 316 notícias financeiras do Status Invest, das categorias Negócios, FIIs e Fiagro, publicadas entre abril e outubro de 2026. Comparamos TF-IDF, embeddings E5 e fusão RRF em 18 consultas. O E5 encontrou a fonte esperada no top 5 nas 18 consultas; TF-IDF, em 16. Testamos RAG local com Qwen e revisamos o fluxo para apresentar evidências literais, com busca de parágrafos e cobertura por regras. Na avaliação exploratória, a revisão respondeu completamente às seis perguntas originais e às seis complementares, com quatro recusas corretas nos controles. As perguntas foram usadas no desenvolvimento e a revisão teve auxílio de IA, sem validação humana independente.
+
+Palavras-chave: Processamento de Linguagem Natural; Recuperação de informações; RAG.

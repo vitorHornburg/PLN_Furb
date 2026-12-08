@@ -1,0 +1,44 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Q02 ['P01', 'P02'] {"resposta": "O fundo imobiliário MCRE11 comunicou uma nova distribuição de rendimentos referente aos resultados de setembro, com pagamento marcado para 23 de outubro de 2026. O valor por cota será de R$ 0,10.\n\nA remuneração informada corresponde a um dividend yield (DY) mensal aproximado de 1,31%, tomando como referência a cotação de R$ 7,64 registrada no encerramento de setembro. O cálculo considera o preço de fechamento do mês.", "fontes": ["N002"]}
+Q06 ['P01', 'P02'] {"resposta": "A Petrobras (PETR4) informou nesta quinta-feira (6) que pagará R$ 17,4 bilhões em dividendos e juros sobre capital próprio (JCP) intercalares aos acionistas, como antecipação da remuneração referente ao exercício de 2026. A decisão foi aprovada pelo conselho de administração e comunicada ao mercado por meio de fato relevante.\n\nOs valores dos rendimentos da Petrobras somam R$ 1,34814262 por ação ordinária e preferencial em circulação, apurados com base no balanço de 30 de junho de 2026. A companhia detalhou que o cronograma inclui duas parcelas de igual valor e que a distribuição considera a posição acionária na data de corte definida.", "fontes": ["N132"]}
+Q10 ['P02', 'P03'] {"resposta": "A propriedade tem 5.346,32 hectares, dos quais 3.939,23 hectares são destinados predominantemente à atividade agrícola. O acordo contempla a alienação integral do ativo rural.\n\nO pagamento será composto por R$ 42 milhões à vista, a transferência de um imóvel rural avaliado em R$ 40 milhões e quatro parcelas anuais que somam R$ 118 milhões. As prestações serão corrigidas a 10% ao ano. A operação inclui a entrega de um imóvel rural como parte do preço.", "fontes": ["N204"]}
+Q14 ['P01', 'P02'] {"resposta": "O resultado do Itaú ( ITUB4 ) no primeiro trimestre de 2026 trouxe lucro líquido recorrente gerencial de R$ 12,3 bilhões, divulgado ontem (5), com alta de 10,4% frente ao 1T25. O desempenho veio próximo ao consenso, que projetava R$ 12,5 bilhões, reforçando a resiliência operacional do maior banco privado do país.\n\nO retorno sobre patrimônio (ROE) anualizado alcançou 24,8%, patamar que mantém o banco entre os mais rentáveis do setor. A eficiência operacional segue como diferencial competitivo, sustentada por controle de custos e avanço em linhas de receitas recorrentes, apesar de volatilidade no mercado.", "fontes": ["N310"]}
+Traceback (most recent call last):
+  File "/private/tmp/pln-u4-run/unidade4/src/experimento_rag_v4.py", line 67, in <module>
+    config.update({'ended_utc':datetime.now(timezone.utc).isoformat(),'outputs':len(rows),'model_calls':sum(len(x['attempts']) for x in rows),'period_guard_outputs':sum(x['response_origin']=='regra_de_periodo' for x in rows),'seconds_model':sum(a['seconds'] for x in rows for a in x['attempts'])});save('execucao.json',config)
+                                                                                              ^^^^^^^^^^^^^^^^^
+  File "/private/tmp/pln-u4-run/unidade4/src/experimento_rag_v4.py", line 60, in run
+    for q in evaluation['queries']:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/private/tmp/pln-u4-run/unidade4/src/experimento_rag_v4.py", line 38, in infer
+    with torch.inference_mode():out=model.generate(**inp,prefix_allowed_tokens_fn=prefix,do_sample=False,max_new_tokens=96,pad_token_id=tok.eos_token_id)
+                                    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/private/tmp/pln-u4-model-deps/torch/utils/_contextlib.py", line 158, in no_grad
+    return func(*args, **kwargs)
+  File "/private/tmp/pln-u4-model-deps/transformers/generation/utils.py", line 2566, in generate
+    result = decoding_method(
+        self,
+    ...<5 lines>...
+        **model_kwargs,
+    )
+  File "/private/tmp/pln-u4-model-deps/transformers/generation/utils.py", line 2789, in _sample
+    outputs = model_forward(**model_inputs, return_dict=True)
+  File "/private/tmp/pln-u4-model-deps/torch/nn/modules/module.py", line 1787, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/private/tmp/pln-u4-model-deps/torch/nn/modules/module.py", line 1798, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/private/tmp/pln-u4-model-deps/transformers/utils/generic.py", line 918, in wrapper
+    output = func(self, *args, **kwargs)
+  File "/private/tmp/pln-u4-model-deps/transformers/models/qwen2/modeling_qwen2.py", line 463, in forward
+    logits = self.lm_head(hidden_states[:, slice_indices, :])
+  File "/private/tmp/pln-u4-model-deps/torch/nn/modules/module.py", line 1787, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/private/tmp/pln-u4-model-deps/torch/nn/modules/module.py", line 1798, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/private/tmp/pln-u4-model-deps/torch/nn/modules/linear.py", line 134, in forward
+    return F.linear(input, self.weight, self.bias)
+           ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt

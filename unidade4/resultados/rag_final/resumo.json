@@ -1,0 +1,13 @@
+{
+  "original_complete": 6,
+  "original_controls_correct": 2,
+  "additional_complete": 6,
+  "additional_controls_correct": 2,
+  "original_answerable": 6,
+  "additional_answerable": 6,
+  "controls": 4,
+  "baseline_original_complete": 0,
+  "baseline_original_controls_correct": 2,
+  "evaluation_type": "Exploratória, usada no desenvolvimento, anotação assistida por IA, sem teste cego ou revisão humana independente.",
+  "response_type": "Extrativa: rascunho do LLM + busca de parágrafos por código, lide e cobertura por regras; sem síntese livre final."
+}

@@ -1,0 +1,35 @@
+{
+  "checked_utc": "2026-12-07T21:28:48.629Z",
+  "scope": "Ajuste de cores; conferência local em navegador",
+  "screens": [
+    {
+      "width": 1440,
+      "bodyWidth": 1440,
+      "hero": "rgb(18, 54, 66)",
+      "examples": 8
+    },
+    {
+      "width": 768,
+      "bodyWidth": 768,
+      "hero": "rgb(18, 54, 66)",
+      "examples": 8
+    },
+    {
+      "width": 390,
+      "bodyWidth": 390,
+      "hero": "rgb(18, 54, 66)",
+      "examples": 8
+    },
+    {
+      "width": 320,
+      "bodyWidth": 320,
+      "hero": "rgb(18, 54, 66)",
+      "examples": 8
+    }
+  ],
+  "filters": "passed",
+  "examples": "passed",
+  "console_errors": [],
+  "result": "passed",
+  "public_deployment": "not performed"
+}

@@ -1,0 +1,81 @@
+{
+  "started_utc": "2026-12-07T19:56:04.466851+00:00",
+  "ended_utc": "2026-12-07T19:56:47.659848+00:00",
+  "python": "3.13.14",
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "device": "mps",
+  "seed": 42,
+  "source_repo": "https://github.com/vitorHornburg/PLN_Furb/",
+  "source_commit": "a1ae5cc2dc5a3ffd603338017dbac2ff829d6bf5",
+  "models": {
+    "embeddings": {
+      "id": "intfloat/multilingual-e5-small",
+      "revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+      "files": [
+        "config.json",
+        "model.safetensors",
+        "sentencepiece.bpe.model",
+        "special_tokens_map.json",
+        "tokenizer.json",
+        "tokenizer_config.json"
+      ]
+    },
+    "gerador": {
+      "id": "Qwen/Qwen2.5-0.5B-Instruct",
+      "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+      "files": [
+        "config.json",
+        "generation_config.json",
+        "merges.txt",
+        "model.safetensors",
+        "tokenizer.json",
+        "tokenizer_config.json",
+        "vocab.json"
+      ]
+    }
+  },
+  "versions": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "scikit-learn": "1.9.1",
+    "torch": "2.15.0",
+    "transformers": "4.57.6",
+    "nbformat": "5.11.1",
+    "nbclient": "0.11.0"
+  },
+  "data_sha256": "924a8700c75bf5a990304b7a76f529875d175d9c6948e698b4c03812754d40e5",
+  "queries_sha256": "4556b42fc44eff832873639765a18a87cefa26987f0f8ed573cd6afcbcba6218",
+  "code_sha256": "212cfe5fb334469dd73c85320b34664db36827bfdf934dcc4714026447b723f3",
+  "chunks": 1718,
+  "documents": 316,
+  "tfidf_features": 76737,
+  "embedding_dim": 384,
+  "tfidf_seconds_fit_and_queries": 0.16113187500741333,
+  "e5_seconds_load_and_encode": 11.636677167000016,
+  "chunking": {
+    "tokenizer": "intfloat/multilingual-e5-small",
+    "tokens": 180,
+    "overlap": 40,
+    "title_in_index": true
+  },
+  "retrieval": {
+    "aggregation": "max chunk score per document",
+    "k": [
+      1,
+      3,
+      5
+    ],
+    "rrf_k": 60
+  },
+  "generation": {
+    "executed": true,
+    "model": "Qwen/Qwen2.5-0.5B-Instruct",
+    "local": true,
+    "dtype": "float32",
+    "do_sample": false,
+    "max_new_tokens": 220,
+    "context_top_k_chunks": 3,
+    "max_chunks_per_doc": 2
+  },
+  "evaluation_note": "18 consultas com fonte-alvo (9 pares lexical/paráfrase); anotações por Codex após leitura da base, sem validação humana independente. Não é avaliação exaustiva de relevância."
+}

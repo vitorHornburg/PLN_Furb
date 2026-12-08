@@ -1,0 +1,27 @@
+{
+  "documents": 316,
+  "chunks": 1718,
+  "queries": 20,
+  "generations": 16,
+  "checks": "passed",
+  "notebook_code_cells": 8,
+  "notebook_all_executed": true,
+  "notebook_errors": 0,
+  "inference_repeated": true,
+  "generation_outputs_identical_to_first_execution": true,
+  "public_deployment": "not performed",
+  "remote_changes": "none",
+  "checked_utc": "2026-12-07T20:46:50.320549+00:00",
+  "notebook_embedded_pngs": 2,
+  "notebook_sha256": "08e1f4ccb066ce5aaa2118b8932909216f49469fb863c7d1f5f5f5bf570e22a3",
+  "notebook_execution_note": "Inferência completa via nbclient, seguida da reexecução da célula de gráficos para incorporar PNGs. Todas as saídas do gerador foram preservadas.",
+  "rag_revision": {
+    "checks": 94,
+    "complete_original": 6,
+    "complete_additional": 6,
+    "correct_controls": 4,
+    "response_type": "extrativa por código a partir de rascunhos v3 e evidências",
+    "notebook": "PLN_Unidade4_RAG_Melhorado_Executado.ipynb",
+    "v4_incomplete": true
+  }
+}

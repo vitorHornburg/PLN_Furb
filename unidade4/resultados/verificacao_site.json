@@ -1,0 +1,98 @@
+{
+  "checked_utc": "2026-12-07T20:45:55.524Z",
+  "browser": "Google Chrome headless via Playwright",
+  "viewports": [
+    {
+      "viewport": 1440,
+      "bodyWidth": 1440,
+      "h1": 1,
+      "lang": "pt-BR",
+      "metricRows": 3,
+      "ragExamples": 8,
+      "status": "passed"
+    },
+    {
+      "viewport": 768,
+      "bodyWidth": 768,
+      "h1": 1,
+      "lang": "pt-BR",
+      "metricRows": 3,
+      "ragExamples": 8,
+      "status": "passed"
+    },
+    {
+      "viewport": 390,
+      "bodyWidth": 390,
+      "h1": 1,
+      "lang": "pt-BR",
+      "metricRows": 3,
+      "ragExamples": 8,
+      "status": "passed"
+    },
+    {
+      "viewport": 320,
+      "bodyWidth": 320,
+      "h1": 1,
+      "lang": "pt-BR",
+      "metricRows": 3,
+      "ragExamples": 8,
+      "status": "passed"
+    }
+  ],
+  "filters": "all three passed",
+  "saved_generation_examples": "8/8 rendered",
+  "source_target_rows": 18,
+  "local_links": [
+    {
+      "href": "arquivos/experimento_unidade4.zip",
+      "status": 200
+    },
+    {
+      "href": "arquivos/PLN_Unidade4_Executado.ipynb",
+      "status": 200
+    },
+    {
+      "href": "arquivos/README.md",
+      "status": 200
+    },
+    {
+      "href": "arquivos/metricas_por_consulta.csv",
+      "status": 200
+    },
+    {
+      "href": "arquivos/ranking_top5.csv",
+      "status": 200
+    },
+    {
+      "href": "arquivos/avaliacao_geracao.csv",
+      "status": 200
+    },
+    {
+      "href": "arquivos/geracoes.json",
+      "status": 200
+    },
+    {
+      "href": "arquivos/execucao.json",
+      "status": 200
+    },
+    {
+      "href": "arquivos/DECLARACAO_IA.md",
+      "status": 200
+    },
+    {
+      "href": "arquivos/PROMPTS.md",
+      "status": 200
+    }
+  ],
+  "internal_anchors": "passed",
+  "file_protocol": "passed",
+  "console_errors": [],
+  "thumbnail": {
+    "width": 1440,
+    "height": 810,
+    "path": "docs/assets/miniatura.png"
+  },
+  "accessibility_scope": "HTML pt-BR, um h1, rótulos dos seletores, âncoras e foco visível implementados. Sem auditoria WCAG completa ou teste com leitor de tela.",
+  "public_deployment": "not performed",
+  "result": "passed"
+}
