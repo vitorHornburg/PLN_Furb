@@ -12,7 +12,7 @@
 
 **Repositório:** https://github.com/vitorHornburg/PLN_Furb/
 
-**Link público do pôster:** https://vitorhornburg.github.io/PLN_Furb/ (publicação em configuração; conferir antes do envio).
+**Link público do pôster:** https://vitorhornburg.github.io/PLN_Furb/ (publicado e acesso sem login conferido).
 
 **Miniatura:** `../../docs/assets/miniatura.png` (PNG). A imagem é uma captura real do pôster preparado nesta entrega.
 
@@ -20,10 +20,12 @@
 
 **Uso de IA:** OpenAI Codex auxiliou elaboração, código, perguntas e revisão. E5 e Qwen foram usados localmente no experimento. Declaração completa em `DECLARACAO_IA.md`.
 
-**Pendências antes do envio:** confirmar o acesso público e publicar a postagem no fórum do AVA; revisão final pela equipe.
+**Pendências antes do envio:** publicar a postagem no fórum do AVA com a miniatura anexada; revisão final pela equipe.
 
 **Canal de entrega:** [ENVIO DO TRABALHO FINAL, fórum do AVA](https://ava.furb.br/mod/forum/view.php?id=61548).
 
 **Prazo informado pelo professor:** 07/12.
 
 A postagem deve conter link do pôster, título, nomes completos, resumo breve, até três palavras-chave e miniatura anexada. O item de fornecedor/chave API se aplica à modalidade B; este trabalho é modalidade A. O texto do aviso foi fornecido pelo usuário nesta conversa.
+
+**Texto curto pronto para copiar:** `POSTAGEM_FORUM.txt`.

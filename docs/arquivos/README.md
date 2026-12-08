@@ -13,7 +13,7 @@ O projeto compara TF-IDF, embeddings multilíngues E5 e fusão de rankings RRF n
 - [Resumo e campos de submissão](unidade4/documentacao/SUBMISSAO.md).
 - [Quadro de tecnologias](unidade4/documentacao/TECNOLOGIAS.md), [declaração de IA](unidade4/documentacao/DECLARACAO_IA.md) e [prompts efetivos](unidade4/documentacao/PROMPTS.md).
 
-**Estado:** publicação autorizada e em configuração no GitHub Pages: https://vitorhornburg.github.io/PLN_Furb/. A validação humana das anotações e conclusões pela equipe ainda não foi realizada nesta sessão.
+**Estado:** pôster publicado e acesso público conferido: [https://vitorhornburg.github.io/PLN_Furb/](https://vitorhornburg.github.io/PLN_Furb/). Código, dados e resultados integrados ao repositório. A postagem no fórum do AVA e a revisão final pela equipe ainda estão pendentes.
 
 ## Resultados principais
 
@@ -124,13 +124,13 @@ Os arquivos `docs/` e `unidade4/` são integrados ao mesmo repositório do semes
 
 No GitHub: Settings → Pages → Deploy from a branch → selecionar a branch que recebeu os arquivos e a pasta `/docs` → Save. [Instruções oficiais](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site).
 
-Endereço configurado para o pôster: https://vitorhornburg.github.io/PLN_Furb/. O estado da publicação está em `unidade4/resultados/publicacao.json`.
+Pôster publicado: https://vitorhornburg.github.io/PLN_Furb/. O estado da publicação está em `unidade4/resultados/publicacao.json`.
 
 ## Limitações e bloqueios
 
 O experimento não testa atualização contínua, qualidade com usuários, desempenho em produção, robustez adversarial nem recomendação de investimento. A primeira versão pequena não respondeu completamente às perguntas desta amostra. A revisão extrativa e seus quatro controles são exploratórios, sem demonstrar segurança geral. O JSON da primeira versão foi solicitado somente por prompt; a revisão usa decodificação restrita para o rascunho e extrai parágrafos por código.
 
-Não foram executados fine-tuning, quantização, agentes no pipeline, MCP ou inferência multimodal. O assistente de elaboração usou ferramentas para desenvolver a entrega; isso é diferente de haver um agente no sistema experimental. A implantação pública foi autorizada e está em configuração. Sem revisão humana da equipe nesta sessão.
+Não foram executados fine-tuning, quantização, agentes no pipeline, MCP ou inferência multimodal. O assistente de elaboração usou ferramentas para desenvolver a entrega; isso é diferente de haver um agente no sistema experimental. Pôster publicado e acesso público conferido. Sem revisão humana da equipe nesta sessão.
 
 ## Referências
 

@@ -49,3 +49,5 @@ Uma experiência adicional v4 tentou seleção de IDs de parágrafos com JSON re
 
 ## Publicação autorizada
 Após confirmar o canal de envio no AVA, o usuário perguntou “tu faz isso?”, autorizando a atualização do repositório e a publicação do pôster. A publicação usa GitHub e GitHub Pages. O aviso do fórum e o prazo 07/12 foram fornecidos pelo usuário. O texto de postagem e a miniatura foram preparados; o estado do envio ao AVA é registrado separadamente.
+
+A publicação no GitHub Pages foi concluída e 11 recursos públicos foram conferidos sem login, com hashes iguais aos arquivos locais. A atualização preserva os arquivos das unidades anteriores e os oito arquivos originais fixados por hash. O fórum do AVA ainda não recebeu postagem.

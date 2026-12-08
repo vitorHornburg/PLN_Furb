@@ -18,8 +18,8 @@ O PDF consultado tem quatro páginas, título **Trabalho da Unidade 4: Etapa Fin
 | Gráficos, tabelas, imagens e processamento | Gráficos derivados, tabelas interativas de resultados salvos, captura/miniatura e exemplo N002. |
 | Avaliação crítica das seis questões | `ANALISE.md`; evidências de recuperação e geração. |
 | Página web, não somente imagem ou PDF | HTML/CSS/JS completos em `docs/`, sem backend. |
-| Código-fonte, resultados e README no mesmo repositório | Integração e publicação autorizadas, em configuração no mesmo repositório. |
-| Link público | Em configuração: https://vitorhornburg.github.io/PLN_Furb/. Estado em `../resultados/publicacao.json`. |
+| Código-fonte, resultados e README no mesmo repositório | Código, documentação e resultados integrados ao mesmo repositório. |
+| Link público | Publicado e verificado sem login: https://vitorhornburg.github.io/PLN_Furb/. Registro em `../resultados/publicacao.json`. |
 | Declaração de IA com fornecedor/modelo/usos ou prompts | `DECLARACAO_IA.md`, `PROMPTS.md`, `geracoes.json`. Modelo exato da sessão Codex não exposto; não inventado. |
 | LLM com acesso e configurações | Qwen 0,5B inicial em float32, até 220 tokens; revisão completa com Qwen 1,5B em float16/MPS, até 256 tokens, JSON restrito e duas tentativas. Detalhes em RAG_MELHORADO.md. |
 | Acessibilidade e funcionamento | Conferência visual inicial em `resultados/verificacao_site.json`; revisão funcional em `resultados/rag_final/verificacao_site.json` (16 exemplos e 3 filtros, sem repetir navegador). Acesso público ainda não testado. |

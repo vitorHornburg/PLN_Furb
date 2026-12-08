@@ -1,0 +1,85 @@
+{
+  "url": "https://vitorhornburg.github.io/PLN_Furb/",
+  "checked_utc": "2026-12-08T00:27:35.494737+00:00",
+  "unauthenticated_http": true,
+  "passed": 11,
+  "checks": [
+    {
+      "path": "index.html",
+      "status": 200,
+      "bytes": 15927,
+      "sha256": "af0be47fc25b8add2900960e84062a622ce235ed1962c5372b8a07792b93c43a",
+      "matches_local": true
+    },
+    {
+      "path": "assets/app.js",
+      "status": 200,
+      "bytes": 8064,
+      "sha256": "a53b751b01a4de18ff3e4950f8a5b71a1d576af70bc493d5299cc2d5ef75519a",
+      "matches_local": true
+    },
+    {
+      "path": "assets/resultados.js",
+      "status": 200,
+      "bytes": 521548,
+      "sha256": "8debe162d1034590045c554458a5f6dfcc52761acf889003b7d5e552b8e7be75",
+      "matches_local": true
+    },
+    {
+      "path": "assets/style.css",
+      "status": 200,
+      "bytes": 15861,
+      "sha256": "98f61aa4848de2c6e71bd0e7e9e2006cc7944f1442f421ab064fd6a12e81e27f",
+      "matches_local": true
+    },
+    {
+      "path": "assets/academico.css",
+      "status": 200,
+      "bytes": 10298,
+      "sha256": "00a8b35f91f26bbd1257ecc7c08f75b167d773b0352192fe344fd09919520666",
+      "matches_local": true
+    },
+    {
+      "path": "assets/miniatura.png",
+      "status": 200,
+      "bytes": 155167,
+      "sha256": "93bd6df581541a591b0b79ecdae463d7029e6cc6a6f50f5334a5318720ee391c",
+      "matches_local": true
+    },
+    {
+      "path": "assets/graficos/rag_completude.png",
+      "status": 200,
+      "bytes": 35696,
+      "sha256": "18a645c83a1d4cb372953e490588dfb080361ac324e677673be08ad16f1026df",
+      "matches_local": true
+    },
+    {
+      "path": "arquivos/experimento_unidade4.zip",
+      "status": 200,
+      "bytes": 4712575,
+      "sha256": "943b8162f48883142c1da8a3164ebc03985b4e4a0d18b80f4e635d47ad4aa5ed",
+      "matches_local": true
+    },
+    {
+      "path": "arquivos/PLN_Unidade4_RAG_Melhorado_Executado.ipynb",
+      "status": 200,
+      "bytes": 63422,
+      "sha256": "ef9717b0784876459aeef82624cb74ad51067881940513f6856dc69c219c08ad",
+      "matches_local": true
+    },
+    {
+      "path": "arquivos/POSTAGEM_FORUM.txt",
+      "status": 200,
+      "bytes": 1038,
+      "sha256": "064073cfef67d68a5fb60f3948361af96e9d24dff05b384b40e650687b513878",
+      "matches_local": true
+    },
+    {
+      "path": "arquivos/publicacao.json",
+      "status": 200,
+      "bytes": 456,
+      "sha256": "ce06c106cc9e4a2f5b52ae9c41d3a829359d9f4290eed4e06ba0feab5104aea2",
+      "matches_local": true
+    }
+  ]
+}

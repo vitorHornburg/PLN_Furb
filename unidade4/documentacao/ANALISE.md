@@ -1,7 +1,7 @@
 # Avaliação: respostas às seis questões do enunciado
 
 ## 1. Em que medida os objetivos foram alcançados?
-Reutilizamos 316 notícias, comparamos TF-IDF, E5 e RRF e executamos RAG local. A primeira versão teve 0/6 respostas completas. A revisão extrativa alcançou 6/6 nas mesmas perguntas e 6/6 nas complementares. A publicação foi autorizada e está em configuração no mesmo repositório. O estado é registrado em `../resultados/publicacao.json`.
+Reutilizamos 316 notícias, comparamos TF-IDF, E5 e RRF e executamos RAG local. A primeira versão teve 0/6 respostas completas. A revisão extrativa alcançou 6/6 nas mesmas perguntas e 6/6 nas complementares. O pôster foi publicado no GitHub Pages e o código foi integrado ao mesmo repositório; o acesso público foi conferido. O estado é registrado em `../resultados/publicacao.json`.
 
 ## 2. Quais técnicas foram mais adequadas?
 E5 obteve Hit@1 de 94,4%, Hit@5 de 100% e MRR@5 de 0,972 nas 18 consultas. TF-IDF ficou em 66,7%, 88,9% e 0,778; RRF em 88,9%, 100% e 0,931. E5 foi melhor neste recorte, sem demonstrar superioridade geral. A resposta extrativa foi mais fiel aos fatos pedidos do que a síntese livre nesta avaliação.

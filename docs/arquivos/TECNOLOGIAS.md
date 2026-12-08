@@ -12,6 +12,6 @@
 
 ## Ferramentas
 
-Python, NumPy, pandas, scikit-learn, PyTorch e Transformers para o experimento; Jupyter/nbclient para o notebook; Matplotlib para gráficos; HTML/CSS/JavaScript sem framework para o pôster. GitHub Pages é o destino da publicação autorizada; o estado está em `../resultados/publicacao.json`. As versões efetivamente usadas estão em `../resultados/execucao.json`.
+Python, NumPy, pandas, scikit-learn, PyTorch e Transformers para o experimento; Jupyter/nbclient para o notebook; Matplotlib para gráficos; HTML/CSS/JavaScript sem framework para o pôster. GitHub Pages hospeda o pôster publicado; o registro de acesso público está em `../resultados/publicacao.json`. As versões efetivamente usadas estão em `../resultados/execucao.json`.
 
 Configurações e estágios: `../resultados/rag_final/execucao.json` e `RAG_MELHORADO.md`.
